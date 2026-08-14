@@ -103,7 +103,7 @@ These tools were developed as part of my capstone project: **"Enterprise Network
 
 ## 📫 Contact
 
-- LinkedIn: (www.linkedin.com/in/mohamed-sayed-ahmed-332356300)
+- LinkedIn: www.linkedin.com/in/mohamed-sayed-ahmed-332356300
 - Email: mr9497986@gmail.com
 - Open to remote opportunities worldwide
 
