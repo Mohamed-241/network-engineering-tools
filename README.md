@@ -103,8 +103,8 @@ These tools were developed as part of my capstone project: **"Enterprise Network
 
 ## 📫 Contact
 
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- Email: email@example.com
+- LinkedIn: [linkedin.com/in/yourprofile](www.linkedin.com/in/mohamed-sayed-ahmed-332356300)
+- Email: mr9497986@gmail.com
 - Open to remote opportunities worldwide
 
 ---
